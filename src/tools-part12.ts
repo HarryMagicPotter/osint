@@ -42,7 +42,7 @@ export const toolDatabasePart12: ToolDatabase = {
     { name: "WebMii", url: "https://webmii.com", tags: ["people-search", "social"] },
     { name: "Namechk", url: "https://namechk.com", tags: ["username", "search"] },
     { name: "Namecheckr", url: "https://namecheckr.com", tags: ["username", "search"] },
-    { name: "UserSearch", url: "https://usersearch.org", tags: ["username", "search"] }
+    { name: "UserSearch", url: "https://usersearch.com/", tags: ["username", "search"] }
   ],
   "Domains, IPs & Network Recon": [
     { name: "Censys Search", url: "https://search.censys.io", tags: ["network", "search"] },

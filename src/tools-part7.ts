@@ -108,14 +108,14 @@ export const toolDatabasePart7: ToolDatabase = {
     {name:"Sherlock (T)",url:"https://github.com/sherlock-project/sherlock",tags:["tool"]},
     {name:"Sylva Identity Discovery (T)",url:"https://sylva.pfeister.dev/",tags:["tool"]},
     {name:"Thats Them",url:"https://thatsthem.com/",tags:["people"]},
-    {name:"UserSearch.org",url:"https://usersearch.org/",tags:["username"]},
+    {name:"UserSearch",url:"https://usersearch.com/",tags:["username"]},
     {name:"WhatsMyName",url:"https://whatsmyname.app/",tags:["username"]},
     {name:"WhatsMyName (T)",url:"https://github.com/WebBreacher/WhatsMyName",tags:["tool"]}
   ],
   "Username OSINT":[
     {name:"WhatsMyName",url:"https://whatsmyname.app",tags:["username"]},
     {name:"KnowEm",url:"https://knowem.com",tags:["username"]},
-    {name:"UserSearch",url:"https://usersearch.org",tags:["username"]},
+    {name:"UserSearch",url:"https://usersearch.com/",tags:["username"]},
     {name:"Namechk",url:"https://namechk.com",tags:["username"]},
     {name:"NameCheckr",url:"https://namecheckr.com",tags:["username"]}
   ],
